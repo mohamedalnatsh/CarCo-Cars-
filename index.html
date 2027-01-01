@@ -1,62 +1,369 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CarCo</title>
-    <link rel="stylesheet" href="Style.css" />
-  </head>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CarCo Cars — Dealership showcase featuring a live car-financing and monthly ownership cost calculator and an interactive test-drive request form." />
+  <title>CarCo Cars | Financing Calculator &amp; Request Form</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./icon-32.png" />
+  <link rel="icon" type="image/png" sizes="64x64" href="./icon-64.png" />
+  <link rel="icon" type="image/png" sizes="128x128" href="./icon-128.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+  <link rel="stylesheet" href="./Style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        <span>CarCo Cars</span>
+      </a>
 
-  <body>
-    <header>
-      <div class="header-btn">
-        <button class="signup-btn">Sign Up</button>
-        <button class="contact-btn">Contact</button>
+      <button
+        type="button"
+        id="mobile-nav-toggle"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About us</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#calculator" class="nav-link">Calculator</a></li>
+          <li><a href="#history" class="nav-link">History</a></li>
+          <li><a href="#request-section" class="nav-link">Contacts</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-cta-group">
+        <button type="button" id="header-signup-btn" class="btn btn-outline">Sign Up</button>
+        <a href="#request-section" id="header-contact-btn" class="btn btn-primary">Contact</a>
       </div>
-      <div class="Menu">
-        <nav>
-          <ul>
-            <li>Home</li>
-            <li>About us</li>
-            <li>Services</li>
-            <li>History</li>
-            <li>Contacts</li>
-          </ul>
-        </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="demo-tag">Dealership Demo &amp; Ownership Estimator</span>
+          <h1>Plan your next car with clear monthly numbers</h1>
+          <p class="hero-lead">
+            Explore CarCo services, estimate financing and running costs in real time, and send an inspection or test-drive request with your numbers attached.
+          </p>
+          <div class="hero-actions">
+            <a href="#calculator" class="btn btn-primary">Open Financing Calculator</a>
+            <a href="#request-section" class="btn btn-outline">Book a Test Drive</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img
+            src="./Photos/BMW_Car.jpg"
+            alt="BMW sedan featured in CarCo Cars showroom"
+            width="640"
+            height="380"
+            loading="lazy"
+          />
+        </div>
       </div>
-      <div class="Logo">CarCo</div>
-    </header>
-    <main>
-      <section class="section_1">
+    </section>
+
+    <!-- About Us -->
+    <section id="about" class="content-section">
+      <div class="container two-col-grid">
         <div>
-          <h1>Welcome to CarCo</h1>
+          <h2>About CarCo Cars</h2>
           <p>
-            Your partner in automotive excellence. We deliver premium cars with
-            cutting-edge technology and outstanding service.
+            CarCo Cars focuses on transparent vehicle pricing, inspected pre-owned and new models, and straightforward ownership budgeting before you commit to a showroom visit.
           </p>
         </div>
-        <img src="./Photos/BMW_Car.jpg" alt="Blue_BMW_Car" />
-      </section>
-      <section class="section_2">
-        <img src="./Photos/M_STARS.jpg" alt="starry_sky" />
-        <div>
-          <h1>Our Services</h1>
-          <ul>
-            <li>Vehicle Sales - New and Used</li>
-            <li>Maintenance and Repair</li>
-            <li>Leasing and Financing Options</li>
-          </ul>
+        <div id="history" class="history-card">
+          <h3>Dealership History (Since 1995)</h3>
+          <p>
+            Founded in 1995 as a family-run automotive showroom, CarCo pairs multi-point mechanical inspections with transparent instalment and running-cost breakdowns.
+          </p>
         </div>
-      </section>
-      <section class="section_3">
-        <h1>About Us</h1>
-        <p>
-          Founded in 1995, CarCo has been a leader in the automotive industry,
-          dedicated to innovation and customer satisfaction. Our team is
-          passionate about delivering the best driving experience.
-        </p>
-      </section>
-    </main>
-    <footer>&copy; 2025 CarCo. All rights reserved.</footer>
-  </body>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="content-section section-tinted">
+      <div class="container">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+          <article class="info-card">
+            <h3>Certified Pre-Owned Sales</h3>
+            <p>Multi-point mechanical and diagnostics check before listing any sedan, hatchback, or SUV.</p>
+          </article>
+          <article class="info-card">
+            <h3>Flexible Instalment Planning</h3>
+            <p>Clear 12-to-72 month financing terms with upfront markup and total-interest visibility.</p>
+          </article>
+          <article class="info-card">
+            <h3>Scheduled Test Drives</h3>
+            <p>Pick your preferred model, date, and time window to reserve a showroom consultation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Car-Financing & Monthly Ownership Calculator -->
+    <section id="calculator" class="content-section" aria-labelledby="calc-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="calc-heading">Car-Financing &amp; Monthly Ownership Calculator</h2>
+          <p>Adjust vehicle financing and monthly running expenses to see your real total cost of ownership.</p>
+        </div>
+
+        <div class="calc-layout">
+          <form id="calc-form" class="calc-inputs-card" novalidate>
+            <div class="calc-group">
+              <h3>Vehicle &amp; Financing</h3>
+              <div class="input-grid">
+                <div class="field">
+                  <label for="calc-price">Car Price ($)</label>
+                  <input id="calc-price" type="number" min="1" step="100" value="24000" aria-describedby="calc-error" required />
+                </div>
+
+                <div class="field">
+                  <label for="calc-down">Down Payment ($)</label>
+                  <input id="calc-down" type="number" min="0" step="100" value="4000" aria-describedby="calc-error" required />
+                </div>
+
+                <div class="field">
+                  <label for="calc-term">Term (Months)</label>
+                  <input id="calc-term" type="number" min="1" max="120" step="1" value="48" aria-describedby="calc-error" required />
+                </div>
+
+                <div class="field">
+                  <label for="calc-rate">Annual Markup Rate (%)</label>
+                  <input id="calc-rate" type="number" min="0" max="50" step="0.1" value="6.5" aria-describedby="calc-error" required />
+                </div>
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <h3>Monthly Running Costs ($)</h3>
+              <div class="input-grid">
+                <div class="field">
+                  <label for="calc-insurance">Insurance / mo ($)</label>
+                  <input id="calc-insurance" type="number" min="0" step="5" value="110" aria-describedby="calc-error" />
+                </div>
+
+                <div class="field">
+                  <label for="calc-registration">Registration / mo ($)</label>
+                  <input id="calc-registration" type="number" min="0" step="5" value="25" aria-describedby="calc-error" />
+                </div>
+
+                <div class="field">
+                  <label for="calc-maintenance">Maintenance / mo ($)</label>
+                  <input id="calc-maintenance" type="number" min="0" step="5" value="65" aria-describedby="calc-error" />
+                </div>
+
+                <div class="field">
+                  <label for="calc-fuel">Fuel / mo ($)</label>
+                  <input id="calc-fuel" type="number" min="0" step="5" value="120" aria-describedby="calc-error" />
+                </div>
+              </div>
+            </div>
+
+            <p id="calc-error" class="inline-error" role="alert" hidden></p>
+          </form>
+
+          <aside class="calc-results-card" aria-label="Calculated ownership summary">
+            <h3>Estimated Cost Breakdown</h3>
+
+            <div class="kpi-pair">
+              <div class="kpi-box">
+                <span class="kpi-label">Monthly Loan Payment</span>
+                <strong id="out-monthly-loan" class="kpi-val">$0.00</strong>
+              </div>
+              <div class="kpi-box kpi-highlight">
+                <span class="kpi-label">Total Monthly Ownership</span>
+                <strong id="out-monthly-ownership" class="kpi-val">$0.00</strong>
+              </div>
+            </div>
+
+            <div class="summary-rows">
+              <div class="summary-row">
+                <span>Financed Principal</span>
+                <strong id="out-principal">$0.00</strong>
+              </div>
+              <div class="summary-row">
+                <span>Total Interest / Markup</span>
+                <strong id="out-total-interest">$0.00</strong>
+              </div>
+              <div class="summary-row">
+                <span>Total Paid Over Term (Loan + Running)</span>
+                <strong id="out-total-term">$0.00</strong>
+              </div>
+            </div>
+
+            <div class="breakdown-block">
+              <div class="breakdown-title">Term Cost Breakdown (Principal / Interest / Running)</div>
+              <div
+                id="breakdown-bar"
+                class="breakdown-bar"
+                role="img"
+                aria-label="Cost breakdown bar"
+              >
+                <span id="bar-seg-principal" class="bar-seg bar-principal"></span>
+                <span id="bar-seg-interest" class="bar-seg bar-interest"></span>
+                <span id="bar-seg-running" class="bar-seg bar-running"></span>
+              </div>
+
+              <ul class="breakdown-legend">
+                <li>
+                  <span class="swatch bar-principal" aria-hidden="true"></span>
+                  <span id="legend-principal">Principal: 0%</span>
+                </li>
+                <li>
+                  <span class="swatch bar-interest" aria-hidden="true"></span>
+                  <span id="legend-interest">Interest: 0%</span>
+                </li>
+                <li>
+                  <span class="swatch bar-running" aria-hidden="true"></span>
+                  <span id="legend-running">Running: 0%</span>
+                </li>
+              </ul>
+            </div>
+
+            <button type="button" id="copy-estimate-btn" class="btn btn-primary btn-block">
+              Copy Estimate to Request Form
+            </button>
+            <p id="calc-copy-status" class="status-note" role="status" aria-live="polite" hidden></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Request / Test-Drive & Contact Form -->
+    <section id="request-section" class="content-section section-tinted" aria-labelledby="request-heading">
+      <div class="container request-container">
+        <div class="section-head">
+          <h2 id="request-heading">Request Consultation or Test Drive</h2>
+          <p>Submit your preferred vehicle and schedule. Demo only — nothing is transmitted to a server.</p>
+        </div>
+
+        <form id="request-form" class="request-card" novalidate>
+          <div class="input-grid">
+            <div class="field">
+              <label for="req-name">Full Name</label>
+              <input
+                id="req-name"
+                type="text"
+                maxlength="80"
+                placeholder="Your full name"
+                aria-invalid="false"
+                aria-describedby="req-name-error"
+                required
+              />
+              <span id="req-name-error" class="inline-error"></span>
+            </div>
+
+            <div class="field">
+              <label for="req-mobile">Mobile Number</label>
+              <input
+                id="req-mobile"
+                type="tel"
+                maxlength="20"
+                placeholder="+970 59 123 4567"
+                aria-invalid="false"
+                aria-describedby="req-mobile-error"
+                required
+              />
+              <span id="req-mobile-error" class="inline-error"></span>
+            </div>
+
+            <div class="field">
+              <label for="req-model">Car Model</label>
+              <select id="req-model" aria-invalid="false" aria-describedby="req-model-error" required>
+                <option value="">Select a model</option>
+                <option value="BMW 3 Series Sedan">BMW 3 Series Sedan</option>
+                <option value="BMW X5 SUV">BMW X5 SUV</option>
+                <option value="Toyota Corolla Hybrid">Toyota Corolla Hybrid</option>
+                <option value="Hyundai Elantra">Hyundai Elantra</option>
+                <option value="Kia Sportage">Kia Sportage</option>
+                <option value="Volkswagen Golf">Volkswagen Golf</option>
+              </select>
+              <span id="req-model-error" class="inline-error"></span>
+            </div>
+
+            <div class="field">
+              <label for="req-date">Preferred Date</label>
+              <input
+                id="req-date"
+                type="date"
+                aria-invalid="false"
+                aria-describedby="req-date-error"
+                required
+              />
+              <span id="req-date-error" class="inline-error"></span>
+            </div>
+
+            <div class="field">
+              <label for="req-time">Preferred Time Window</label>
+              <select id="req-time" aria-invalid="false" aria-describedby="req-time-error" required>
+                <option value="">Select a time window</option>
+                <option value="09:00 - 12:00">Morning (09:00 - 12:00)</option>
+                <option value="12:00 - 15:00">Midday (12:00 - 15:00)</option>
+                <option value="15:00 - 18:00">Afternoon (15:00 - 18:00)</option>
+              </select>
+              <span id="req-time-error" class="inline-error"></span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="req-notes">Notes (Optional)</label>
+            <textarea
+              id="req-notes"
+              rows="3"
+              maxlength="300"
+              placeholder="Questions about inspection, trade-in, or instalment terms..."
+              aria-invalid="false"
+              aria-describedby="req-notes-error"
+            ></textarea>
+            <span id="req-notes-error" class="inline-error"></span>
+          </div>
+
+          <div class="field">
+            <label for="req-estimate">Copied Financing Estimate (Read-Only)</label>
+            <textarea
+              id="req-estimate"
+              rows="2"
+              readonly
+              placeholder="Use 'Copy Estimate to Request Form' above to attach your calculated plan."
+            ></textarea>
+          </div>
+
+          <div class="form-footer-actions">
+            <button type="submit" class="btn btn-primary">Submit Demo Request</button>
+          </div>
+
+          <div id="req-success-box" class="success-box" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="footer-year"></span> CarCo Cars — Dealership Showcase &amp; Financing Calculator Demo.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/calc.js"></script>
+  <script type="module" src="./js/form.js"></script>
+</body>
 </html>
