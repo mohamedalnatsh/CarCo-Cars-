@@ -622,3 +622,8 @@ textarea {
     grid-template-columns: 1fr;
   }
 }
+
+/* Nav jumps land below the sticky header instead of under it */
+section[id] {
+  scroll-margin-top: 92px;
+}
